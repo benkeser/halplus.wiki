@@ -30,6 +30,7 @@ HAL todo list
 - Alternative prediction implementations
     * R
          - dplyr
+         - data.table
     * C++
          - Armadillo / MLPACK
 - Larger algorithm re-implementation
