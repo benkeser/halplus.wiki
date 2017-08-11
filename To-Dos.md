@@ -33,6 +33,7 @@
     * C++
          - MLPACK
     * [`RcppMLPACK2`](https://github.com/rcppmlpack/rcppmlpack2)
+         - CK: this version doesn't include the MLPACK libraries, and therefore has a much higher installation burden, esp. for windows users.
 
 - Alternative prediction implementations
     * R
