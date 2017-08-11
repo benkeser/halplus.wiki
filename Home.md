@@ -1,1 +1,1 @@
-Welcome to the halplus wiki!
+Welcome to the wiki for the `hal` R package!
