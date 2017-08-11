@@ -35,7 +35,7 @@
     * [`RcppMLPACK2`](https://github.com/rcppmlpack/rcppmlpack2)
          - CK: this version doesn't include the MLPACK libraries, and therefore has a much higher installation burden, esp. for windows users. Perhaps there is a pre-built bundled version somewhere.
          - CK: Also "Loading the package will crash an RStudio binary that is older than the daily build version 1.1.129."
-         - - NH: the project itself seems like it's an early stage kind of thing (based on a quick glance) and they don't support Windows themselves, other than recommending building from source. if [`RcppMLPACK`]() is for some reason more robust (other than including the actual `mlpack` source) than I can see a good argument for using that; otherwise, there's not much sense in using a significantly older `mlpack` version just to cater to some users. _Aside:_ if we're going to comment here, can we move this to an issue -- it's really annoying to cut my comment, reload the page, and paste it, just due to the page being edited.
+         - NH: the project itself seems like it's an early stage kind of thing (based on a quick glance) and they don't support Windows themselves, other than recommending building from source. if [`RcppMLPACK`]() is for some reason more robust (other than including the actual `mlpack` source) than I can see a good argument for using that; otherwise, there's not much sense in using a significantly older `mlpack` version just to cater to some users. _Aside:_ if we're going to comment here, can we move this to an issue -- it's really annoying to cut my comment, reload the page, and paste it, just due to the page being edited.
 
 - Alternative prediction implementations
     * R
