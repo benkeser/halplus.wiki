@@ -33,5 +33,9 @@ HAL todo list
     * C++
          - Armadillo / MLPACK
 - Larger algorithm re-implementation
-     * Saving the indicator functions in a list with two vectors:  variables used (e.g. x1, x3), and cutoffs (1.5, 10.2)
+     * Saving the indicator functions in a list with two vectors: variables used (e.g. x1, x3), and cutoffs (1.5, 10.2)
+- Wider R ML framework support
+    * mlr wrapper
+    * caret wrapper
 - Python implementation based on C++ core (ala xgboost, arborist, etc.)
+    * then scikit-learn wrapper
