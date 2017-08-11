@@ -33,7 +33,8 @@
     * C++
          - MLPACK
     * [`RcppMLPACK2`](https://github.com/rcppmlpack/rcppmlpack2)
-         - CK: this version doesn't include the MLPACK libraries, and therefore has a much higher installation burden, esp. for windows users.
+         - CK: this version doesn't include the MLPACK libraries, and therefore has a much higher installation burden, esp. for windows users. Perhaps there is a pre-built bundled version somewhere.
+         - CK: Also "Loading the package will crash an RStudio binary that is older than the daily build version 1.1.129."
 
 - Alternative prediction implementations
     * R
