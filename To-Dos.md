@@ -24,6 +24,7 @@
      * Resume adding interactions after initial partial fit to see if it improves performance
 
 - More extensive performance profiling (RAM and CPU)
+     * Also compare LAPACK/BLAS implementations: default, Intel MKL, or OpenBLAS
 
 - Clear written description of all parts of the algorithm
      * Solid examples in "On Adaptive Propensity Score Truncation in Causal Inference" (Cheng Ju et al.)
