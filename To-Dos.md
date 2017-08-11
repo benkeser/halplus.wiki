@@ -25,6 +25,7 @@
 
 - More extensive performance profiling (RAM and CPU)
      * Also compare LAPACK/BLAS implementations: default, Intel MKL, or OpenBLAS
+     * Improved compilation may also be helpful, e.g. -O3 optimization in gcc.
 
 - Clear written description of all parts of the algorithm
      * Solid examples in "On Adaptive Propensity Score Truncation in Causal Inference" (Cheng Ju et al.)
