@@ -1,4 +1,4 @@
-HAL todo list
+# HAL todo list
 
 - [ ] Move duplicationCheck into its own function
    * Easier to test
