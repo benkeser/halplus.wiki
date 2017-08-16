@@ -8,6 +8,7 @@
      - Armadillo sparseMat
      - Eigen?
      - Eventually: OpenMP and OpenACC (GPU) support
+         - See [cuSparse](https://developer.nvidia.com/cusparse) for sparse matrices on gpu
    * R
      - `dplyr`
      - `data.table`
