@@ -9,6 +9,7 @@
      - Eigen?
      - Eventually: OpenMP and OpenACC (GPU) support
          - See [cuSparse](https://developer.nvidia.com/cusparse) for sparse matrices on gpu
+         - Also http://rcppcore.github.io/RcppParallel/
    * R
      - `dplyr`
      - `data.table`
